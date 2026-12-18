@@ -1,0 +1,6 @@
+{
+  "name": "Pulso 59",
+  "description": "Recordatorio háptico silencioso exactamente al minuto :59:00 de cada hora, 100% offline y de mínimo consumo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
